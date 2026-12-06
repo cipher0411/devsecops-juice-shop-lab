@@ -6,7 +6,7 @@ name: juice-shop-lab
 
 services:
   juice-shop:
-    image: bkimminich/juice-shop:v20.4.0@sha256:9bbaecc41791f00b002bc65931cc5ff355fbdb941fa72b06558c18dace43197b
+    image: bkimminich/juice-shop:v20.5.0@sha256:c9fee339f833aafdcd7da115c9b99409f2766de5e2882f0267838efafbfedd09
     container_name: juice-shop-lab-app
     user: "65532"
     restart: "no"
